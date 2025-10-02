@@ -38,11 +38,11 @@ def reset(event=None):
 
 def round():
 
-    text = tk.Label(my_app, text='مهره های پایین برای شماست',\
+    text = tk.Label(my_app, text='The lower beads are for you.',\
     font=('arial', 20), bg='white', fg='black')
     text.pack(pady=(20, 0))
 
-    score = tk.Label(my_app, text=f'شما {your_score} | {bot_score} حریف',\
+    score = tk.Label(my_app, text=f'your_score {your_score} | {bot_score} bot_score',\
     font=('arial', 15), bg='white', fg='black')
     score.pack(pady=(20, 0))
 
@@ -81,25 +81,25 @@ def round():
 
         if robot_selection == 'rock':
 
-            text.config(text='شما نه بردید نه باختید')
+            text.config(text='You neither won nor lost.')
             picture_robot_paperTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'paper':
 
             bot_score += 1
-            text.config(text='شما باختید')
+            text.config(text='you lost')
             picture_robot_rockTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'scissors':
 
             your_score += 1
-            text.config(text='شما بردید')
+            text.config(text='you won')
             picture_robot_rockTk.pack_forget()
             picture_robot_paperTk.pack_forget()
 
-        repeat = tk.Button(my_app, text='شروع مجدد',\
+        repeat = tk.Button(my_app, text='restart',\
         highlightbackground='white', command=reset)
         repeat.pack()
 
@@ -115,24 +115,24 @@ def round():
         if robot_selection == 'rock':
 
             your_score += 1
-            text.config(text='شما بردید')
+            text.config(text='you won')
             picture_robot_paperTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'paper':
 
-            text.config(text='شما نه بردید نه باختید')
+            text.config(text='You neither won nor lost.')
             picture_robot_rockTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'scissors':
 
             bot_score += 1
-            text.config(text='شما باختید')
+            text.config(text='you lost')
             picture_robot_rockTk.pack_forget()
             picture_robot_paperTk.pack_forget()
 
-        repeat = tk.Button(my_app, text='شروع مجدد',\
+        repeat = tk.Button(my_app, text='restart',\
         highlightbackground='white', command=reset)
         repeat.pack()
 
@@ -148,24 +148,24 @@ def round():
         if robot_selection == 'rock':
 
             bot_score += 1
-            text.config(text='شما باختید')
+            text.config(text='you lost')
             picture_robot_paperTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'paper':
 
             your_score += 1
-            text.config(text='شما بردید')
+            text.config(text='you won')
             picture_robot_rockTk.pack_forget()
             picture_robot_scissorsTk.pack_forget()
 
         elif robot_selection == 'scissors':
 
-            text.config(text='شما نه بردید نه باختید')
+            text.config(text='You neither won nor lost.')
             picture_robot_rockTk.pack_forget()
             picture_robot_paperTk.pack_forget()
 
-        round_button = tk.Button(my_app, text='شروع مجدد',\
+        round_button = tk.Button(my_app, text='restart',\
         highlightbackground='white', command=reset)
         round_button.pack()
 
